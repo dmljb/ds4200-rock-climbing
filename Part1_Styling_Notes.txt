@@ -1,0 +1,13 @@
+DS4200 HW3
+
+Website link:
+https://dmljb.github.io/ds4200-rock-climbing/routes.html
+
+Styling & Customizations implemented (beyond basics):
+1) Custom typography with heading weight/letter-spacing using Inter font.
+2) Dark color theme with a double accent palette (mint with cool blue) and a subtle radial gradient background.
+3) Layout polish: responsive grid hero, rounded the cards, sticky header, and soft shadows.
+4) Interactive touches: animated nav underline, link glow, framed images.
+
+Contact section:
+- Email, GitHub, Instagram links present on Home page (not implemented, but its simple, just add links).
